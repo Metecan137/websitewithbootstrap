@@ -1,0 +1,25 @@
+  /* Görseldeki özel renkleri yakalamak için küçük eklemeler */
+        .navbar {
+            background-color: #343a40 !important; /* Koyu gri/siyah arka plan */
+        }
+        .navbar-brand {
+            color: #ff4d4d !important; /* Sol üstteki kırmızı logo rengi */
+            font-weight: bold;
+        }
+        .nav-link {
+            color: #adb5bd !important; /* Linklerin gri rengi */
+        }
+        .nav-link:hover {
+            color: #ffffff !important; /* Üzerine gelince beyaz olması için */
+        }
+        .nav-link.active {
+            color: #ffffff !important; /* Aktif sayfa linki beyaz */
+        }
+        .maincolor {
+          background-color: #E9ECEF;
+        }
+        .card-img-top {
+        height: 200px; /* Tüm resimlerin alanı 200px olsun */
+        object-fit: contain; /* Resmin oranını bozmadan kutuya sığdırır */
+        padding: 15px;
+        }
